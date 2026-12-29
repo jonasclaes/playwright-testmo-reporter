@@ -1,5 +1,11 @@
 # playwright-testmo-reporter
 
+## 1.20.0
+
+### Minor Changes
+
+- [`2600943`](https://github.com/jonasclaes/playwright-testmo-reporter/commit/26009437497a21d0438a2db846b431bea3034751) Thanks [@jonasclaes](https://github.com/jonasclaes)! - security patches
+
 ## 1.19.4
 
 ### Patch Changes
