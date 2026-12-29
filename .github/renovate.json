@@ -4,12 +4,18 @@
   "github-actions": {
     "enabled": false
   },
+  "minimumReleaseAge": "1 day",
   "prHourlyLimit": 0,
   "prConcurrentLimit": 0,
   "packageRules": [
     {
       "matchDatasources": ["npm"],
       "groupName": "npm dependencies"
+    },
+    {
+      "description": "ts-jest, typescript-eslint and tsup need the compiler API, which TypeScript 7 does not ship",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
     }
   ]
 }
