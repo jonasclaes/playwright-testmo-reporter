@@ -19,6 +19,7 @@ permissions:
   issues: write
   pull-requests: write
   statuses: write
+  vulnerability-alerts: read
 
 concurrency:
   group: renovate
