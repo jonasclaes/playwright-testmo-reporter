@@ -35,6 +35,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should generate an XML file when test run is successful", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -72,6 +73,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include a passed test case in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -120,6 +122,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include a failed test case in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -194,6 +197,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include a skipped test case in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -242,6 +246,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include stdout in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -304,6 +309,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include stderr in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -366,6 +372,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include annotations in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -415,6 +422,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include attachments in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -500,6 +508,7 @@ describe("Playwright Testmo Reporter", () => {
 
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -578,6 +587,7 @@ describe("Playwright Testmo Reporter", () => {
   it("should include steps in the XML file", async () => {
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
@@ -728,6 +738,7 @@ describe("Playwright Testmo Reporter", () => {
 
     const mockConfig: FullConfig = {
       projects: [],
+      filteredProjects: [],
       reporter: [],
       webServer: null,
       forbidOnly: false,
