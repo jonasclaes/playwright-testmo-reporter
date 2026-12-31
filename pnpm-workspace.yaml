@@ -15,5 +15,5 @@ minimumReleaseAgeExclude:
 # Remove each one once its parents depend on a fixed release.
 overrides:
   "basic-ftp@<6.2.4": "^6.2.4" # get-uri 6, via @testmo/testmo-cli
-  "glob@<14.0.6": "^14.0.6" # jest, test-exclude, @testmo/testmo-cli
+  "glob@<14.0.6": "^15.0.0" # jest, test-exclude, @testmo/testmo-cli
   "minimatch@<11.0.8": "^11.0.8" # test-exclude
